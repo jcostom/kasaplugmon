@@ -3,9 +3,9 @@ Watch a Kasa Smart Plug and make sure it stays on
 
 Every INTERVAL seconds, kasaplugmon checks the plug at PLUG_IP and switches it back on if it is off. It talks to the plug directly on your LAN; nothing goes through TP-Link's cloud.
 
-## Plugs and firmware (0.4.0)
+## Plugs and firmware (0.5.0)
 
-As of 0.4.0, kasaplugmon uses current python-kasa (0.13).
+As of 0.5.0, kasaplugmon uses current python-kasa (0.13).
 
 - Plugs on older firmware (the original, unauthenticated local protocol) work with no extra settings, same as before.
 - Plugs on newer firmware, and Tapo plugs, use TP-Link's newer authenticated local protocol. For those, also pass KASA_USERNAME and KASA_PASSWORD (your TP-Link / Kasa app login).

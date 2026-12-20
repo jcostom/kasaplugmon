@@ -11,7 +11,7 @@ import time
 from kasa import (AuthenticationError, Credentials, Device, DeviceConfig,
                   Discover, KasaException)
 
-VER = '0.4.0'
+VER = '0.5.0'
 USER_AGENT = f'kasaplugmon/{VER}'
 HEARTBEAT = '/tmp/kasaplugmon.heartbeat'
 PLUG_TIMEOUT = 10  # seconds for each plug request
