@@ -1,6 +1,4 @@
 ---
-version: '3'
-
 services:
   kasaplugmon:
     image: ghcr.io/jcostom/kasaplugmon:latest
@@ -9,6 +7,9 @@ services:
     environment:
       - TZ=America/New_York
       - PLUG_IP=ip.addr.of.plug-here
+      # Only for plugs on newer (authenticated) firmware:
+      # - KASA_USERNAME=your-tplink-login
+      # - KASA_PASSWORD=your-tplink-password
       - DEBUG=0
     restart: unless-stopped
     networks:
